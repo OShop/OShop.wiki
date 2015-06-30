@@ -8,7 +8,7 @@ Provides check-out service for customers.
 Provides customer management.
 
 ### Express check-out
-Provides check-out service without account. *(Work in progress- not ready)*
+Provides check-out service without account. *(Work in progress - not ready)*
 
 ### Locations
 Provides location management.
