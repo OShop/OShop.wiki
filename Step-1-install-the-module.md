@@ -37,3 +37,5 @@ Navigate to the home page of the GitHub project fork, or the parent GitHub proje
 Visit the Orchard documentation: [Enabling and disabling features](http://docs.orchardproject.net/Documentation/Enabling-and-disabling-features) for more information.
 
 **(8)** You have successfully installed the OShop module in your Orchard CMS instance. It is ready to be configured.
+
+**(9)** Depending on you requirements, you will need enable other OShop features. In this wiki you can read more about each feature, including how to configure any settings.
