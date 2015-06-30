@@ -12,7 +12,7 @@ Provides check-out service without account. *(Work in progress- not ready)*
 
 ### Locations
 Provides location management.
-[Configuration help >>>](OShop-Locations-configuration)
+[Configuration help >>>](Configuration:-locations)
 
 ### Offline payment
 Enables offline payment.
