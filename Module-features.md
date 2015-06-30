@@ -1,0 +1,36 @@
+### OShop
+E-commerce module for Orchard CMS.
+
+### Customer check-out
+Provides check-out service for customers.
+
+### Customers
+Provides customer management.
+
+### Express check-out
+Provides check-out service without account. *(Work in progress- not ready)*
+
+### Locations
+Provides location management.
+[Configuration help >>>](OShop-Locations-configuration)
+
+### Offline payment
+Enables offline payment.
+
+### Orders
+Provides orders management.
+
+### Payment
+Enables payment features.
+
+### Products
+Provides product part.
+
+### Shipping
+Provides shipping service.
+
+### Shopping cart
+Provides shopping Cart service.
+
+### VAT
+Provides VAT management.
