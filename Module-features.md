@@ -12,7 +12,7 @@ Provides check-out service without account. *(Work in progress- not ready)*
 
 ### Locations
 Provides location management.
-[Configuration help >>>](Configuration:-locations)
+[Configuration help >>>](Configuration of locations feature)
 
 ### Offline payment
 Enables offline payment.
