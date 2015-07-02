@@ -1,5 +1,5 @@
 ### OShop
-E-commerce module for Orchard CMS.
+E-commerce module for Orchard CMS. [Configuration help >>>](Configure-OShop-feature)
 
 ### Customer check-out
 Provides check-out service for customers.
