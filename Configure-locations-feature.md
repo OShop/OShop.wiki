@@ -1,6 +1,6 @@
 If you enable the 'OShop Locations' feature, before testing or deployment, you must configure it first.
 
-**Orchard Admin Dashboard > OShop > Locations **
+**Orchard Admin Dashboard > OShop > Locations**
 
 ### Minimum configuration;
 
